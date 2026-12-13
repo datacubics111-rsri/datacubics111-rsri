@@ -22,7 +22,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=datacubics111-rsri&label=Profile%20Views&color=00b4d8&style=for-the-badge&labelColor=0d1117)
 ![Followers](https://img.shields.io/github/followers/datacubics111-rsri?style=for-the-badge&logo=github&color=00eaff&labelColor=0d1117)
-![Open to Work](https://img.shields.io/badge/Open%20to-Internships%20%26%20Research%20Projects-00eaff?style=for-the-badge&labelColor=0d1117)
+![Open to Work](https://img.shields.io/badge/Open%20to-Remote%20Jobs%20%26%20Research%20Projects-00eaff?style=for-the-badge&labelColor=0d1117)
 
 </div>
 
