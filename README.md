@@ -9,10 +9,7 @@
 <br/>
 
 <!-- SOCIAL BADGES -->
-<a href="https://www.linkedin.com/in/rajashree-ghosh-79b4a1383/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" />
-</a>
-&nbsp;
+
 <a href="mailto:datacubics111@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Email-datacubics111%40gmail.com-00eaff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" />
 </a>
@@ -164,8 +161,7 @@ class RajashreeGhosh:
 
 **Open to internships, research collaborations, and project-based data roles.**
 
-<a href="https://www.linkedin.com/in/rajashree-ghosh-79b4a1383/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
-&nbsp;
+
 <a href="mailto:datacubics111@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-00eaff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" /></a>
 
 <br/>
